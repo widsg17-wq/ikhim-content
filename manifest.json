@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1796560767781,
+  "updatedAt": 1796562220621,
   "packs": [
     {
       "id": "ja-sample",
@@ -15,6 +15,21 @@
         "vocab": 5,
         "grammar": 2,
         "problems": 2
+      }
+    },
+    {
+      "id": "ja-readings",
+      "title": "읽을거리",
+      "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
+      "tag": "읽을거리",
+      "default": true,
+      "version": 264341646124578,
+      "file": "packs/ja-readings.json.gz",
+      "bytes": 24130,
+      "counts": {
+        "vocab": 30,
+        "grammar": 10,
+        "problems": 10
       }
     }
   ],
@@ -36,6 +51,18 @@
       "detail": "JpVocab이 AI(Claude)로 작성 후 검토",
       "url": "",
       "license": "CC BY 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "マックス・パーキンズ · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%BA?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%BA",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "Global Voices 日本語",
+      "detail": "戦時下の5年を生き抜くウクライナのスモールビジネス · 原文: Nevena Borisova, 翻訳: Akiko Shimizu",
+      "url": "https://jp.globalvoices.org/2026/11/25/65858/",
+      "license": "CC BY 3.0"
     }
   ]
 }
