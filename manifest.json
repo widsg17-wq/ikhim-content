@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "updatedAt": 1796560358266,
+  "packs": [
+    {
+      "id": "ja-sample",
+      "title": "맛보기 (일본어)",
+      "description": "앱 동작 확인용 샘플 (직접 작성한 단어 5개·문법 2개·독해 1지문)",
+      "tag": "맛보기",
+      "default": true,
+      "version": 191669383045583,
+      "file": "packs/ja-sample.json.gz",
+      "bytes": 4086,
+      "counts": {
+        "vocab": 5,
+        "grammar": 2,
+        "problems": 2
+      }
+    },
+    {
+      "id": "ja-jlpt-n2-vocab",
+      "title": "JLPT N2 단어",
+      "description": "JLPT N2 단어 — 뜻·한자 훈음·예문·퀴즈",
+      "tag": "JLPT N2",
+      "default": true,
+      "version": 106899175154912,
+      "file": "packs/ja-jlpt-n2-vocab.json.gz",
+      "bytes": 123,
+      "counts": {
+        "vocab": 0,
+        "grammar": 0,
+        "problems": 0
+      }
+    },
+    {
+      "id": "ja-readings",
+      "title": "읽을거리",
+      "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
+      "tag": "읽을거리",
+      "default": true,
+      "version": 52736309167946,
+      "file": "packs/ja-readings.json.gz",
+      "bytes": 128,
+      "counts": {
+        "vocab": 0,
+        "grammar": 0,
+        "problems": 0
+      }
+    }
+  ],
+  "credits": [
+    {
+      "name": "JpVocab 직접 작성",
+      "detail": "",
+      "url": "",
+      "license": "CC BY 4.0"
+    },
+    {
+      "name": "JLPT 단어 목록",
+      "detail": "Jonathan Waller (tanos.co.uk) · CSV 정리: elzup/jlpt-word-list (MIT)",
+      "url": "https://www.tanos.co.uk/jlpt/",
+      "license": "CC BY"
+    },
+    {
+      "name": "한국어 뜻·한자 훈음·예문·오답 보기",
+      "detail": "JpVocab이 AI(Claude)로 작성 후 검토",
+      "url": "",
+      "license": "CC BY 4.0"
+    }
+  ]
+}
