@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1796560372856,
+  "updatedAt": 1796560767781,
   "packs": [
     {
       "id": "ja-sample",
@@ -8,9 +8,9 @@
       "description": "앱 동작 확인용 샘플 (직접 작성한 단어 5개·문법 2개·독해 1지문)",
       "tag": "맛보기",
       "default": true,
-      "version": 191669383045583,
+      "version": 208225386828046,
       "file": "packs/ja-sample.json.gz",
-      "bytes": 4086,
+      "bytes": 4094,
       "counts": {
         "vocab": 5,
         "grammar": 2,
