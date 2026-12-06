@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1796562220621,
+  "updatedAt": 1796575795780,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 264341646124578,
+      "version": 273945501324983,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 24130,
+      "bytes": 45977,
       "counts": {
-        "vocab": 30,
-        "grammar": 10,
-        "problems": 10
+        "vocab": 54,
+        "grammar": 20,
+        "problems": 21
       }
     }
   ],
@@ -54,9 +54,21 @@
     },
     {
       "name": "ウィキペディア日本語版",
+      "detail": "日本パノラマ館 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%91%E3%83%8E%E3%83%A9%E3%83%9E%E9%A4%A8?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%91%E3%83%8E%E3%83%A9%E3%83%9E%E9%A4%A8",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
       "detail": "マックス・パーキンズ · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%BA?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%BA",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "Global Voices 日本語",
+      "detail": "サウンド・オブ・レジスタンス · 原文: Sydney Allen, 翻訳: Yasuhisa Miyata",
+      "url": "https://jp.globalvoices.org/2026/11/23/65882/",
+      "license": "CC BY 3.0"
     },
     {
       "name": "Global Voices 日本語",
