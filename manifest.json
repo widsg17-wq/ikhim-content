@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1796560358266,
+  "updatedAt": 1796560372856,
   "packs": [
     {
       "id": "ja-sample",
@@ -15,36 +15,6 @@
         "vocab": 5,
         "grammar": 2,
         "problems": 2
-      }
-    },
-    {
-      "id": "ja-jlpt-n2-vocab",
-      "title": "JLPT N2 단어",
-      "description": "JLPT N2 단어 — 뜻·한자 훈음·예문·퀴즈",
-      "tag": "JLPT N2",
-      "default": true,
-      "version": 106899175154912,
-      "file": "packs/ja-jlpt-n2-vocab.json.gz",
-      "bytes": 123,
-      "counts": {
-        "vocab": 0,
-        "grammar": 0,
-        "problems": 0
-      }
-    },
-    {
-      "id": "ja-readings",
-      "title": "읽을거리",
-      "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
-      "tag": "읽을거리",
-      "default": true,
-      "version": 52736309167946,
-      "file": "packs/ja-readings.json.gz",
-      "bytes": 128,
-      "counts": {
-        "vocab": 0,
-        "grammar": 0,
-        "problems": 0
       }
     }
   ],
