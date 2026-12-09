@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1796769024092,
+  "updatedAt": 1796855996466,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 131114352928433,
+      "version": 48547632915365,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 94934,
+      "bytes": 118346,
       "counts": {
-        "vocab": 118,
-        "grammar": 38,
-        "problems": 42
+        "vocab": 148,
+        "grammar": 48,
+        "problems": 52
       }
     }
   ],
@@ -99,6 +99,18 @@
       "detail": "オーストラリアで鳥インフルエンザに備え数千羽のコガタペンギンがワクチン接種へ · 原文: Kevin Rennie, 翻訳: Moegi Tanaka",
       "url": "https://jp.globalvoices.org/2026/11/01/65754/",
       "license": "CC BY 3.0"
+    },
+    {
+      "name": "Global Voices 日本語",
+      "detail": "ロシアの朝鮮人の困難な歩みを振り返る · 原文: Daria Dergacheva, 翻訳: Mitsuo Sugano",
+      "url": "https://jp.globalvoices.org/2026/10/26/65749/",
+      "license": "CC BY 3.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "アカウキクサ属 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AB%E3%82%A6%E3%82%AD%E3%82%AF%E3%82%B5%E5%B1%9E?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AB%E3%82%A6%E3%82%AD%E3%82%AF%E3%82%B5%E5%B1%9E",
+      "license": "CC BY-SA 4.0"
     }
   ]
 }
