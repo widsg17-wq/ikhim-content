@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1796855996466,
+  "updatedAt": 1796941313446,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 48547632915365,
+      "version": 278364074129446,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 118346,
+      "bytes": 143556,
       "counts": {
-        "vocab": 148,
-        "grammar": 48,
-        "problems": 52
+        "vocab": 179,
+        "grammar": 58,
+        "problems": 62
       }
     }
   ],
@@ -111,6 +111,18 @@
       "detail": "アカウキクサ属 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AB%E3%82%A6%E3%82%AD%E3%82%AF%E3%82%B5%E5%B1%9E?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AB%E3%82%A6%E3%82%AD%E3%82%AF%E3%82%B5%E5%B1%9E",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "きさらぎ駅 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%81%8D%E3%81%95%E3%82%89%E3%81%8E%E9%A7%85?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8D%E3%81%95%E3%82%89%E3%81%8E%E9%A7%85",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "Global Voices 日本語",
+      "detail": "太平洋で緊張が高まるなか、日本の若者が平和運動の新しいかたちを模索 · 原文: Jo Carter, 翻訳: Jo Carter",
+      "url": "https://jp.globalvoices.org/2026/10/23/65906/",
+      "license": "CC BY 3.0"
     }
   ]
 }
