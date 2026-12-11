@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1796941313446,
+  "updatedAt": 1797017555337,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 278364074129446,
+      "version": 130026397219828,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 143556,
+      "bytes": 169575,
       "counts": {
-        "vocab": 179,
-        "grammar": 58,
-        "problems": 62
+        "vocab": 210,
+        "grammar": 68,
+        "problems": 72
       }
     }
   ],
@@ -123,6 +123,18 @@
       "detail": "太平洋で緊張が高まるなか、日本の若者が平和運動の新しいかたちを模索 · 原文: Jo Carter, 翻訳: Jo Carter",
       "url": "https://jp.globalvoices.org/2026/10/23/65906/",
       "license": "CC BY 3.0"
+    },
+    {
+      "name": "Global Voices 日本語",
+      "detail": "2026年8月27日、ネパール土石流災害翌日の記者の記録 · 原文: Nepali Times, 翻訳: Miyu Yamamoto",
+      "url": "https://jp.globalvoices.org/2026/10/15/65764/",
+      "license": "CC BY 3.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "ガズデン購入50セント硬貨 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%82%AC%E3%82%BA%E3%83%87%E3%83%B3%E8%B3%BC%E5%85%A550%E3%82%BB%E3%83%B3%E3%83%88%E7%A1%AC%E8%B2%A8?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%82%BA%E3%83%87%E3%83%B3%E8%B3%BC%E5%85%A550%E3%82%BB%E3%83%B3%E3%83%88%E7%A1%AC%E8%B2%A8",
+      "license": "CC BY-SA 4.0"
     }
   ]
 }
