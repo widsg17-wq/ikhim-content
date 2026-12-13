@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1797156132278,
+  "updatedAt": 1797206243906,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 208315935163495,
+      "version": 233953634816808,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 192484,
+      "bytes": 218465,
       "counts": {
-        "vocab": 236,
-        "grammar": 78,
-        "problems": 82
+        "vocab": 273,
+        "grammar": 89,
+        "problems": 92
       }
     }
   ],
@@ -140,6 +140,18 @@
       "name": "Global Voices 日本語",
       "detail": "沖縄の米軍基地が阻む、琉球先住民族の認知と権利の訴え · 原文: Jo Carter, 翻訳: Jo Carter",
       "url": "https://jp.globalvoices.org/2026/10/09/65886/",
+      "license": "CC BY 3.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "枯木鳴鵙図 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E6%9E%AF%E6%9C%A8%E9%B3%B4%E9%B5%99%E5%9B%B3?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9E%AF%E6%9C%A8%E9%B3%B4%E9%B5%99%E5%9B%B3",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "Global Voices 日本語",
+      "detail": "時空を超えてジェンダー多様性を巡る旅へ · 原文: Oiwan Lam, 翻訳: Yasuhisa Miyata",
+      "url": "https://jp.globalvoices.org/2026/10/03/65613/",
       "license": "CC BY 3.0"
     },
     {
