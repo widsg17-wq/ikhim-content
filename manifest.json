@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1797017555337,
+  "updatedAt": 1797156132278,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 130026397219828,
+      "version": 208315935163495,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 169575,
+      "bytes": 192484,
       "counts": {
-        "vocab": 210,
-        "grammar": 68,
-        "problems": 72
+        "vocab": 236,
+        "grammar": 78,
+        "problems": 82
       }
     }
   ],
@@ -134,6 +134,18 @@
       "name": "ウィキペディア日本語版",
       "detail": "ガズデン購入50セント硬貨 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%82%AC%E3%82%BA%E3%83%87%E3%83%B3%E8%B3%BC%E5%85%A550%E3%82%BB%E3%83%B3%E3%83%88%E7%A1%AC%E8%B2%A8?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%82%BA%E3%83%87%E3%83%B3%E8%B3%BC%E5%85%A550%E3%82%BB%E3%83%B3%E3%83%88%E7%A1%AC%E8%B2%A8",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "Global Voices 日本語",
+      "detail": "沖縄の米軍基地が阻む、琉球先住民族の認知と権利の訴え · 原文: Jo Carter, 翻訳: Jo Carter",
+      "url": "https://jp.globalvoices.org/2026/10/09/65886/",
+      "license": "CC BY 3.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "佐原の町並み · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF",
       "license": "CC BY-SA 4.0"
     }
   ]
