@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1797206243906,
+  "updatedAt": 1797295835891,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 233953634816808,
+      "version": 6123548302425,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 218465,
+      "bytes": 242315,
       "counts": {
-        "vocab": 273,
-        "grammar": 89,
-        "problems": 92
+        "vocab": 302,
+        "grammar": 98,
+        "problems": 102
       }
     }
   ],
@@ -159,6 +159,18 @@
       "detail": "佐原の町並み · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%8E%9F%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF",
       "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "コロンビアにおけるカバ · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%93%E3%82%A2%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%82%AB%E3%83%90?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%93%E3%82%A2%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%82%AB%E3%83%90",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "Global Voices 日本語",
+      "detail": "シリアの「連帯の畑」で在来種子の再生を目指す · 原文: lahlah, 翻訳: Moegi Tanaka",
+      "url": "https://jp.globalvoices.org/2026/09/28/65726/",
+      "license": "CC BY 3.0"
     }
   ]
 }
