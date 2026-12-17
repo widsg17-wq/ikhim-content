@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1797295835891,
+  "updatedAt": 1797495817029,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 6123548302425,
+      "version": 236354271092998,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 242315,
+      "bytes": 253371,
       "counts": {
-        "vocab": 302,
-        "grammar": 98,
-        "problems": 102
+        "vocab": 312,
+        "grammar": 102,
+        "problems": 107
       }
     }
   ],
@@ -171,6 +171,12 @@
       "detail": "シリアの「連帯の畑」で在来種子の再生を目指す · 原文: lahlah, 翻訳: Moegi Tanaka",
       "url": "https://jp.globalvoices.org/2026/09/28/65726/",
       "license": "CC BY 3.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "叡山電鉄700系電車 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E5%8F%A1%E5%B1%B1%E9%9B%BB%E9%89%84700%E7%B3%BB%E9%9B%BB%E8%BB%8A?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A1%E5%B1%B1%E9%9B%BB%E9%89%84700%E7%B3%BB%E9%9B%BB%E8%BB%8A",
+      "license": "CC BY-SA 4.0"
     }
   ]
 }
