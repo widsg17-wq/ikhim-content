@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1797495817029,
+  "updatedAt": 1797556781155,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 236354271092998,
+      "version": 182174232876994,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 253371,
+      "bytes": 266435,
       "counts": {
-        "vocab": 312,
-        "grammar": 102,
-        "problems": 107
+        "vocab": 328,
+        "grammar": 107,
+        "problems": 112
       }
     }
   ],
@@ -176,6 +176,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "叡山電鉄700系電車 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E5%8F%A1%E5%B1%B1%E9%9B%BB%E9%89%84700%E7%B3%BB%E9%9B%BB%E8%BB%8A?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E5%8F%A1%E5%B1%B1%E9%9B%BB%E9%89%84700%E7%B3%BB%E9%9B%BB%E8%BB%8A",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "きゅうくらりん · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%81%8D%E3%82%85%E3%81%86%E3%81%8F%E3%82%89%E3%82%8A%E3%82%93?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8D%E3%82%85%E3%81%86%E3%81%8F%E3%82%89%E3%82%8A%E3%82%93",
       "license": "CC BY-SA 4.0"
     }
   ]
