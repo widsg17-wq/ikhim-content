@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1797556781155,
+  "updatedAt": 1797641339880,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 182174232876994,
+      "version": 56684765811862,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 266435,
+      "bytes": 276855,
       "counts": {
-        "vocab": 328,
-        "grammar": 107,
-        "problems": 112
+        "vocab": 342,
+        "grammar": 112,
+        "problems": 117
       }
     }
   ],
@@ -182,6 +182,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "きゅうくらりん · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%81%8D%E3%82%85%E3%81%86%E3%81%8F%E3%82%89%E3%82%8A%E3%82%93?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E3%81%8D%E3%82%85%E3%81%86%E3%81%8F%E3%82%89%E3%82%8A%E3%82%93",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "かに座 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%AB%E5%BA%A7?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%AB%E5%BA%A7",
       "license": "CC BY-SA 4.0"
     }
   ]
