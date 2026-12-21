@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1797736573915,
+  "updatedAt": 1797830646456,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 9150276924334,
+      "version": 42694657111795,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 287264,
+      "bytes": 300994,
       "counts": {
-        "vocab": 356,
-        "grammar": 117,
-        "problems": 122
+        "vocab": 372,
+        "grammar": 122,
+        "problems": 128
       }
     }
   ],
@@ -194,6 +194,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "シジミタテハ科 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%B8%E3%83%9F%E3%82%BF%E3%83%86%E3%83%8F%E7%A7%91?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%B8%E3%83%9F%E3%82%BF%E3%83%86%E3%83%8F%E7%A7%91",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "尾形藤吉 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%BD%A2%E8%97%A4%E5%90%89?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%BD%A2%E8%97%A4%E5%90%89",
       "license": "CC BY-SA 4.0"
     }
   ]
