@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1797830646456,
+  "updatedAt": 1798177950114,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 42694657111795,
+      "version": 163786341864328,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 300994,
+      "bytes": 311708,
       "counts": {
-        "vocab": 372,
-        "grammar": 122,
-        "problems": 128
+        "vocab": 385,
+        "grammar": 126,
+        "problems": 133
       }
     }
   ],
@@ -200,6 +200,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "尾形藤吉 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%BD%A2%E8%97%A4%E5%90%89?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%BD%A2%E8%97%A4%E5%90%89",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "アリス・ギイ · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AA%E3%82%B9%E3%83%BB%E3%82%AE%E3%82%A4?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AA%E3%82%B9%E3%83%BB%E3%82%AE%E3%82%A4",
       "license": "CC BY-SA 4.0"
     }
   ]
