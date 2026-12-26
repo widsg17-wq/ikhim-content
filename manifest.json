@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1798177950114,
+  "updatedAt": 1798272182422,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 163786341864328,
+      "version": 91750431864867,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 311708,
+      "bytes": 321563,
       "counts": {
-        "vocab": 385,
-        "grammar": 126,
-        "problems": 133
+        "vocab": 397,
+        "grammar": 131,
+        "problems": 138
       }
     }
   ],
@@ -206,6 +206,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "アリス・ギイ · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AA%E3%82%B9%E3%83%BB%E3%82%AE%E3%82%A4?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AA%E3%82%B9%E3%83%BB%E3%82%AE%E3%82%A4",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "カタルーニャ州 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BF%E3%83%AB%E3%83%BC%E3%83%8B%E3%83%A3%E5%B7%9E?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BF%E3%83%AB%E3%83%BC%E3%83%8B%E3%83%A3%E5%B7%9E",
       "license": "CC BY-SA 4.0"
     }
   ]
