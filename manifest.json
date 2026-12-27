@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1798272182422,
+  "updatedAt": 1798333143442,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 91750431864867,
+      "version": 260411478482063,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 321563,
+      "bytes": 333464,
       "counts": {
-        "vocab": 397,
-        "grammar": 131,
-        "problems": 138
+        "vocab": 409,
+        "grammar": 136,
+        "problems": 144
       }
     }
   ],
@@ -212,6 +212,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "カタルーニャ州 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BF%E3%83%AB%E3%83%BC%E3%83%8B%E3%83%A3%E5%B7%9E?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BF%E3%83%AB%E3%83%BC%E3%83%8B%E3%83%A3%E5%B7%9E",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "十六島ホタルエビ発生地 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E5%8D%81%E5%85%AD%E5%B3%B6%E3%83%9B%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%93%E7%99%BA%E7%94%9F%E5%9C%B0?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%85%AD%E5%B3%B6%E3%83%9B%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%93%E7%99%BA%E7%94%9F%E5%9C%B0",
       "license": "CC BY-SA 4.0"
     }
   ]
