@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1798333143442,
+  "updatedAt": 1798422990423,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 260411478482063,
+      "version": 156122988561781,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 333464,
+      "bytes": 345401,
       "counts": {
-        "vocab": 409,
-        "grammar": 136,
-        "problems": 144
+        "vocab": 424,
+        "grammar": 141,
+        "problems": 149
       }
     }
   ],
@@ -218,6 +218,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "十六島ホタルエビ発生地 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E5%8D%81%E5%85%AD%E5%B3%B6%E3%83%9B%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%93%E7%99%BA%E7%94%9F%E5%9C%B0?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%85%AD%E5%B3%B6%E3%83%9B%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%93%E7%99%BA%E7%94%9F%E5%9C%B0",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "自由海論 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B5%B7%E8%AB%96?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B5%B7%E8%AB%96",
       "license": "CC BY-SA 4.0"
     }
   ]
