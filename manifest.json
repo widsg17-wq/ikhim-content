@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1798543051866,
+  "updatedAt": 1798610344115,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 24025288546500,
+      "version": 154587481838130,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 356975,
+      "bytes": 369086,
       "counts": {
-        "vocab": 440,
-        "grammar": 146,
-        "problems": 154
+        "vocab": 454,
+        "grammar": 151,
+        "problems": 159
       }
     }
   ],
@@ -230,6 +230,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "清凉寺木造釈迦如来立像 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E6%B8%85%E5%87%89%E5%AF%BA%E6%9C%A8%E9%80%A0%E9%87%88%E8%BF%A6%E5%A6%82%E6%9D%A5%E7%AB%8B%E5%83%8F?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E5%87%89%E5%AF%BA%E6%9C%A8%E9%80%A0%E9%87%88%E8%BF%A6%E5%A6%82%E6%9D%A5%E7%AB%8B%E5%83%8F",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "夏油温泉の石灰華 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E5%A4%8F%E6%B2%B9%E6%B8%A9%E6%B3%89%E3%81%AE%E7%9F%B3%E7%81%B0%E8%8F%AF?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E6%B2%B9%E6%B8%A9%E6%B3%89%E3%81%AE%E7%9F%B3%E7%81%B0%E8%8F%AF",
       "license": "CC BY-SA 4.0"
     }
   ]
