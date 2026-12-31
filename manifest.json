@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1798610344115,
+  "updatedAt": 1798680481290,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 154587481838130,
+      "version": 33297794909973,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 369086,
+      "bytes": 382880,
       "counts": {
-        "vocab": 454,
-        "grammar": 151,
-        "problems": 159
+        "vocab": 470,
+        "grammar": 156,
+        "problems": 165
       }
     }
   ],
@@ -236,6 +236,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "夏油温泉の石灰華 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E5%A4%8F%E6%B2%B9%E6%B8%A9%E6%B3%89%E3%81%AE%E7%9F%B3%E7%81%B0%E8%8F%AF?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E6%B2%B9%E6%B8%A9%E6%B3%89%E3%81%AE%E7%9F%B3%E7%81%B0%E8%8F%AF",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "津田応助 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E6%B4%A5%E7%94%B0%E5%BF%9C%E5%8A%A9?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E7%94%B0%E5%BF%9C%E5%8A%A9",
       "license": "CC BY-SA 4.0"
     }
   ]
