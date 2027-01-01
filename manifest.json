@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1798680481290,
+  "updatedAt": 1798788291022,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 33297794909973,
+      "version": 55257712632284,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 382880,
+      "bytes": 395394,
       "counts": {
-        "vocab": 470,
-        "grammar": 156,
-        "problems": 165
+        "vocab": 487,
+        "grammar": 161,
+        "problems": 170
       }
     }
   ],
@@ -242,6 +242,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "津田応助 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E6%B4%A5%E7%94%B0%E5%BF%9C%E5%8A%A9?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E7%94%B0%E5%BF%9C%E5%8A%A9",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "井亀あおい · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E4%BA%95%E4%BA%80%E3%81%82%E3%81%8A%E3%81%84?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%BA%80%E3%81%82%E3%81%8A%E3%81%84",
       "license": "CC BY-SA 4.0"
     }
   ]
