@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": 1798788291022,
+  "updatedAt": 1798859318131,
   "packs": [
     {
       "id": "ja-sample",
@@ -23,13 +23,13 @@
       "description": "오픈 라이선스 기사·글로 만든 단어장·번역·독해 문제 (원문 출처 표시)",
       "tag": "읽을거리",
       "default": true,
-      "version": 55257712632284,
+      "version": 95515499749218,
       "file": "packs/ja-readings.json.gz",
-      "bytes": 395394,
+      "bytes": 408255,
       "counts": {
-        "vocab": 487,
-        "grammar": 161,
-        "problems": 170
+        "vocab": 503,
+        "grammar": 165,
+        "problems": 175
       }
     }
   ],
@@ -248,6 +248,12 @@
       "name": "ウィキペディア日本語版",
       "detail": "井亀あおい · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E4%BA%95%E4%BA%80%E3%81%82%E3%81%8A%E3%81%84?action=history)",
       "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%BA%80%E3%81%82%E3%81%8A%E3%81%84",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ウィキペディア日本語版",
+      "detail": "全日空横浜サッカークラブ・ボイコット事件 · ウィキペディアの執筆者 (편집 이력: https://ja.wikipedia.org/wiki/%E5%85%A8%E6%97%A5%E7%A9%BA%E6%A8%AA%E6%B5%9C%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96%E3%83%BB%E3%83%9C%E3%82%A4%E3%82%B3%E3%83%83%E3%83%88%E4%BA%8B%E4%BB%B6?action=history)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%A8%E6%97%A5%E7%A9%BA%E6%A8%AA%E6%B5%9C%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96%E3%83%BB%E3%83%9C%E3%82%A4%E3%82%B3%E3%83%83%E3%83%88%E4%BA%8B%E4%BB%B6",
       "license": "CC BY-SA 4.0"
     }
   ]
